@@ -1,7 +1,7 @@
 url: https://gitlab.com/explore
-status: up
-code: 200
-responseTime: 184
-lastUpdated: 2026-11-29T03:22:57.859Z
+status: down
+code: 429
+responseTime: 154
+lastUpdated: 2026-11-29T04:21:08.316Z
 startTime: 2025-07-03T14:58:26.155Z
 generator: Upptime <https://github.com/upptime/upptime>
