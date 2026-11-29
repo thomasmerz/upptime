@@ -915,23 +915,23 @@
     "url": "http://security.ubuntu.com/ubuntu",
     "icon": "https://raw.githubusercontent.com/thomasmerz/upptime/master/assets/logo_ubuntu_22359.webp",
     "slug": "ubuntu-repos-security",
-    "status": "down",
+    "status": "up",
     "uptime": "99.84%",
-    "uptimeDay": "98.04%",
-    "uptimeWeek": "99.72%",
-    "uptimeMonth": "99.49%",
+    "uptimeDay": "97.87%",
+    "uptimeWeek": "99.70%",
+    "uptimeMonth": "99.48%",
     "uptimeYear": "99.84%",
-    "time": 981,
-    "timeDay": 18922,
-    "timeWeek": 5051,
-    "timeMonth": 3456,
-    "timeYear": 981,
+    "time": 976,
+    "timeDay": 12631,
+    "timeWeek": 4496,
+    "timeMonth": 3363,
+    "timeYear": 976,
     "dailyMinutesDown": {
       "2026-07-22": 129,
       "2026-08-04": 86,
       "2026-11-11": 180,
       "2026-11-19": 16,
-      "2026-11-29": 28
+      "2026-11-29": 31
     }
   },
   {
