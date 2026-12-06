@@ -577,7 +577,7 @@
     "icon": "https://raw.githubusercontent.com/thomasmerz/upptime/master/assets/raw.githubusercontent.com-9001-copyparty-hovudstraum-docs-logo.svg",
     "slug": "dashboards-nbg",
     "status": "up",
-    "uptime": "98.63%",
+    "uptime": "98.64%",
     "uptimeDay": "100.00%",
     "uptimeWeek": "100.00%",
     "uptimeMonth": "100.00%",
@@ -855,20 +855,21 @@
     "url": "https://gitlab.com/explore",
     "icon": "https://raw.githubusercontent.com/thomasmerz/upptime/master/assets/144_Gitlab_logo_logos-512.png",
     "slug": "git-lab",
-    "status": "up",
+    "status": "down",
     "uptime": "99.99%",
-    "uptimeDay": "100.00%",
-    "uptimeWeek": "100.00%",
-    "uptimeMonth": "100.00%",
+    "uptimeDay": "99.84%",
+    "uptimeWeek": "99.98%",
+    "uptimeMonth": "99.99%",
     "uptimeYear": "99.99%",
     "time": 563,
-    "timeDay": 206,
+    "timeDay": 189,
     "timeWeek": 172,
     "timeMonth": 175,
-    "timeYear": 374,
+    "timeYear": 373,
     "dailyMinutesDown": {
       "2026-03-04": 19,
-      "2026-03-06": 33
+      "2026-03-06": 33,
+      "2026-12-06": 2
     }
   },
   {
@@ -915,14 +916,14 @@
     "icon": "https://raw.githubusercontent.com/thomasmerz/upptime/master/assets/logo_ubuntu_22359.webp",
     "slug": "ubuntu-repos-security",
     "status": "down",
-    "uptime": "99.74%",
-    "uptimeDay": "86.26%",
-    "uptimeWeek": "96.95%",
-    "uptimeMonth": "98.85%",
-    "uptimeYear": "99.74%",
+    "uptime": "99.64%",
+    "uptimeDay": "66.49%",
+    "uptimeWeek": "94.38%",
+    "uptimeMonth": "98.20%",
+    "uptimeYear": "99.64%",
     "time": 1123,
     "timeDay": 297,
-    "timeWeek": 6482,
+    "timeWeek": 4048,
     "timeMonth": 4153,
     "timeYear": 1123,
     "dailyMinutesDown": {
@@ -933,7 +934,7 @@
       "2026-11-29": 25,
       "2026-11-30": 37,
       "2026-12-01": 47,
-      "2026-12-06": 198
+      "2026-12-06": 483
     }
   },
   {
@@ -942,14 +943,14 @@
     "icon": "https://raw.githubusercontent.com/thomasmerz/upptime/master/assets/logo_ubuntu_22359.webp",
     "slug": "ubuntu-repos-backports",
     "status": "down",
-    "uptime": "99.74%",
-    "uptimeDay": "88.63%",
-    "uptimeWeek": "97.72%",
-    "uptimeMonth": "99.07%",
-    "uptimeYear": "99.74%",
+    "uptime": "99.64%",
+    "uptimeDay": "68.86%",
+    "uptimeWeek": "94.90%",
+    "uptimeMonth": "98.42%",
+    "uptimeYear": "99.64%",
     "time": 887,
     "timeDay": 388,
-    "timeWeek": 3082,
+    "timeWeek": 898,
     "timeMonth": 1705,
     "timeYear": 887,
     "dailyMinutesDown": {
@@ -958,7 +959,7 @@
       "2026-11-11": 178,
       "2026-11-30": 26,
       "2026-12-01": 40,
-      "2026-12-06": 164
+      "2026-12-06": 448
     }
   },
   {
