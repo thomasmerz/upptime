@@ -916,9 +916,9 @@
     "slug": "ubuntu-repos-security",
     "status": "down",
     "uptime": "99.81%",
-    "uptimeDay": "99.17%",
-    "uptimeWeek": "98.80%",
-    "uptimeMonth": "99.28%",
+    "uptimeDay": "98.48%",
+    "uptimeWeek": "98.70%",
+    "uptimeMonth": "99.25%",
     "uptimeYear": "99.81%",
     "time": 1127,
     "timeDay": 264,
@@ -933,7 +933,7 @@
       "2026-11-29": 25,
       "2026-11-30": 37,
       "2026-12-01": 47,
-      "2026-12-06": 12
+      "2026-12-06": 22
     }
   },
   {
@@ -941,24 +941,24 @@
     "url": "http://archive.ubuntu.com/ubuntu",
     "icon": "https://raw.githubusercontent.com/thomasmerz/upptime/master/assets/logo_ubuntu_22359.webp",
     "slug": "ubuntu-repos-backports",
-    "status": "down",
+    "status": "up",
     "uptime": "99.80%",
-    "uptimeDay": "99.88%",
-    "uptimeWeek": "99.33%",
-    "uptimeMonth": "99.44%",
+    "uptimeDay": "99.31%",
+    "uptimeWeek": "99.25%",
+    "uptimeMonth": "99.42%",
     "uptimeYear": "99.80%",
-    "time": 897,
-    "timeDay": 476,
-    "timeWeek": 3828,
-    "timeMonth": 1858,
-    "timeYear": 897,
+    "time": 895,
+    "timeDay": 475,
+    "timeWeek": 3548,
+    "timeMonth": 1820,
+    "timeYear": 895,
     "dailyMinutesDown": {
       "2026-07-22": 212,
       "2026-08-04": 99,
       "2026-11-11": 178,
       "2026-11-30": 26,
       "2026-12-01": 40,
-      "2026-12-06": 2
+      "2026-12-06": 10
     }
   },
   {
