@@ -855,21 +855,21 @@
     "url": "https://gitlab.com/explore",
     "icon": "https://raw.githubusercontent.com/thomasmerz/upptime/master/assets/144_Gitlab_logo_logos-512.png",
     "slug": "git-lab",
-    "status": "down",
+    "status": "up",
     "uptime": "99.99%",
-    "uptimeDay": "99.84%",
-    "uptimeWeek": "99.98%",
-    "uptimeMonth": "99.99%",
+    "uptimeDay": "99.33%",
+    "uptimeWeek": "99.90%",
+    "uptimeMonth": "99.98%",
     "uptimeYear": "99.99%",
-    "time": 563,
-    "timeDay": 189,
-    "timeWeek": 172,
-    "timeMonth": 175,
+    "time": 562,
+    "timeDay": 195,
+    "timeWeek": 174,
+    "timeMonth": 176,
     "timeYear": 373,
     "dailyMinutesDown": {
       "2026-03-04": 19,
       "2026-03-06": 33,
-      "2026-12-06": 2
+      "2026-12-06": 10
     }
   },
   {
@@ -917,9 +917,9 @@
     "slug": "ubuntu-repos-security",
     "status": "down",
     "uptime": "99.64%",
-    "uptimeDay": "66.49%",
-    "uptimeWeek": "94.38%",
-    "uptimeMonth": "98.20%",
+    "uptimeDay": "65.85%",
+    "uptimeWeek": "94.29%",
+    "uptimeMonth": "98.18%",
     "uptimeYear": "99.64%",
     "time": 1123,
     "timeDay": 297,
@@ -934,7 +934,7 @@
       "2026-11-29": 25,
       "2026-11-30": 37,
       "2026-12-01": 47,
-      "2026-12-06": 483
+      "2026-12-06": 492
     }
   },
   {
@@ -944,9 +944,9 @@
     "slug": "ubuntu-repos-backports",
     "status": "down",
     "uptime": "99.64%",
-    "uptimeDay": "68.86%",
-    "uptimeWeek": "94.90%",
-    "uptimeMonth": "98.42%",
+    "uptimeDay": "68.22%",
+    "uptimeWeek": "94.81%",
+    "uptimeMonth": "98.40%",
     "uptimeYear": "99.64%",
     "time": 887,
     "timeDay": 388,
@@ -959,7 +959,7 @@
       "2026-11-11": 178,
       "2026-11-30": 26,
       "2026-12-01": 40,
-      "2026-12-06": 448
+      "2026-12-06": 458
     }
   },
   {
