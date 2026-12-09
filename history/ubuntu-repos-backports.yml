@@ -1,7 +1,7 @@
 url: http://archive.ubuntu.com/ubuntu
-status: down
-code: 403
-responseTime: 1047
-lastUpdated: 2026-12-09T10:51:10.334Z
+status: up
+code: 200
+responseTime: 546
+lastUpdated: 2026-12-09T11:01:03.777Z
 startTime: 2026-05-26T15:32:54.067Z
 generator: Upptime <https://github.com/upptime/upptime>
