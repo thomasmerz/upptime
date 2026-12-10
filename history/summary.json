@@ -258,7 +258,7 @@
     "timeDay": 703,
     "timeWeek": 895,
     "timeMonth": 1837,
-    "timeYear": 1000,
+    "timeYear": 1001,
     "dailyMinutesDown": {
       "2026-01-23": 51,
       "2026-02-13": 19,
@@ -283,7 +283,7 @@
     "timeDay": 650,
     "timeWeek": 836,
     "timeMonth": 788,
-    "timeYear": 783,
+    "timeYear": 784,
     "dailyMinutesDown": {}
   },
   {
@@ -319,7 +319,7 @@
     "timeDay": 572,
     "timeWeek": 675,
     "timeMonth": 712,
-    "timeYear": 700,
+    "timeYear": 701,
     "dailyMinutesDown": {}
   },
   {
@@ -355,7 +355,7 @@
     "timeDay": 523,
     "timeWeek": 748,
     "timeMonth": 646,
-    "timeYear": 755,
+    "timeYear": 754,
     "dailyMinutesDown": {
       "2026-01-23": 50,
       "2026-02-13": 63,
@@ -397,7 +397,7 @@
     "timeDay": 636,
     "timeWeek": 831,
     "timeMonth": 1032,
-    "timeYear": 706,
+    "timeYear": 707,
     "dailyMinutesDown": {}
   },
   {
@@ -500,7 +500,7 @@
     "timeDay": 1860,
     "timeWeek": 1905,
     "timeMonth": 1848,
-    "timeYear": 1667,
+    "timeYear": 1668,
     "dailyMinutesDown": {
       "2026-07-10": 802,
       "2026-07-09": 1127
@@ -542,7 +542,7 @@
     "timeDay": 1426,
     "timeWeek": 1619,
     "timeMonth": 1545,
-    "timeYear": 1575,
+    "timeYear": 1576,
     "dailyMinutesDown": {
       "2026-01-23": 49,
       "2026-02-13": 19,
@@ -606,7 +606,7 @@
     "timeDay": 366,
     "timeWeek": 473,
     "timeMonth": 463,
-    "timeYear": 456,
+    "timeYear": 457,
     "dailyMinutesDown": {
       "2026-06-22": 28
     }
@@ -647,7 +647,7 @@
     "timeDay": 300,
     "timeWeek": 417,
     "timeMonth": 391,
-    "timeYear": 377,
+    "timeYear": 378,
     "dailyMinutesDown": {
       "2026-05-11": 243,
       "2026-06-22": 28
@@ -748,7 +748,7 @@
     "timeDay": 688,
     "timeWeek": 958,
     "timeMonth": 1056,
-    "timeYear": 965,
+    "timeYear": 966,
     "dailyMinutesDown": {
       "2025-12-26": 294,
       "2026-02-03": 20,
@@ -770,7 +770,7 @@
     "timeDay": 515,
     "timeWeek": 712,
     "timeMonth": 667,
-    "timeYear": 584,
+    "timeYear": 585,
     "dailyMinutesDown": {
       "2026-05-02": 269,
       "2026-05-04": 314,
@@ -819,7 +819,7 @@
     "timeDay": 730,
     "timeWeek": 1072,
     "timeMonth": 1055,
-    "timeYear": 1179,
+    "timeYear": 1170,
     "dailyMinutesDown": {
       "2026-06-11": 66
     }
@@ -865,7 +865,7 @@
     "timeDay": 114,
     "timeWeek": 170,
     "timeMonth": 174,
-    "timeYear": 364,
+    "timeYear": 363,
     "dailyMinutesDown": {
       "2026-03-04": 19,
       "2026-03-06": 33
@@ -917,8 +917,8 @@
     "status": "down",
     "uptime": "97.38%",
     "uptimeDay": "0.00%",
-    "uptimeWeek": "30.93%",
-    "uptimeMonth": "83.41%",
+    "uptimeWeek": "30.83%",
+    "uptimeMonth": "83.39%",
     "uptimeYear": "97.38%",
     "time": 1354,
     "timeDay": 404,
@@ -933,7 +933,7 @@
       "2026-11-29": 25,
       "2026-11-30": 37,
       "2026-12-01": 47,
-      "2026-12-10": 1373,
+      "2026-12-10": 1383,
       "2026-12-09": 1440,
       "2026-12-08": 1440,
       "2026-12-07": 1440,
@@ -945,17 +945,17 @@
     "url": "http://archive.ubuntu.com/ubuntu",
     "icon": "https://raw.githubusercontent.com/thomasmerz/upptime/master/assets/logo_ubuntu_22359.webp",
     "slug": "ubuntu-repos-backports",
-    "status": "up",
-    "uptime": "97.96%",
-    "uptimeDay": "73.91%",
-    "uptimeWeek": "47.79%",
-    "uptimeMonth": "87.43%",
-    "uptimeYear": "97.96%",
-    "time": 928,
+    "status": "down",
+    "uptime": "97.97%",
+    "uptimeDay": "75.18%",
+    "uptimeWeek": "47.87%",
+    "uptimeMonth": "87.45%",
+    "uptimeYear": "97.97%",
+    "time": 927,
     "timeDay": 432,
-    "timeWeek": 966,
-    "timeMonth": 1172,
-    "timeYear": 928,
+    "timeWeek": 962,
+    "timeMonth": 1168,
+    "timeYear": 927,
     "dailyMinutesDown": {
       "2026-07-22": 212,
       "2026-08-04": 99,
@@ -966,7 +966,7 @@
       "2026-12-09": 812,
       "2026-12-08": 1440,
       "2026-12-07": 1440,
-      "2026-12-10": 339
+      "2026-12-10": 331
     }
   },
   {
