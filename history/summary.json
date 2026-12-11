@@ -896,8 +896,8 @@
     "slug": "ubuntu-repos",
     "status": "down",
     "uptime": "99.93%",
-    "uptimeDay": "99.86%",
-    "uptimeWeek": "99.98%",
+    "uptimeDay": "99.73%",
+    "uptimeWeek": "99.96%",
     "uptimeMonth": "99.56%",
     "uptimeYear": "99.93%",
     "time": 1317,
@@ -907,7 +907,7 @@
     "timeYear": 1317,
     "dailyMinutesDown": {
       "2026-11-11": 189,
-      "2026-12-11": 2
+      "2026-12-11": 4
     }
   },
   {
@@ -917,7 +917,7 @@
     "slug": "ubuntu-repos-security",
     "status": "up",
     "uptime": "97.12%",
-    "uptimeDay": "0.14%",
+    "uptimeDay": "0.27%",
     "uptimeWeek": "23.25%",
     "uptimeMonth": "81.64%",
     "uptimeYear": "97.12%",
@@ -979,8 +979,8 @@
     "slug": "ubuntu-repos-esm",
     "status": "down",
     "uptime": "99.94%",
-    "uptimeDay": "99.87%",
-    "uptimeWeek": "99.98%",
+    "uptimeDay": "99.74%",
+    "uptimeWeek": "99.96%",
     "uptimeMonth": "99.59%",
     "uptimeYear": "99.94%",
     "time": 314,
@@ -990,7 +990,7 @@
     "timeYear": 314,
     "dailyMinutesDown": {
       "2026-11-11": 176,
-      "2026-12-11": 2
+      "2026-12-11": 4
     }
   }
 ]
