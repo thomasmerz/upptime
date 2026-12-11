@@ -917,7 +917,7 @@
     "slug": "ubuntu-repos-security",
     "status": "up",
     "uptime": "97.12%",
-    "uptimeDay": "4.07%",
+    "uptimeDay": "4.20%",
     "uptimeWeek": "23.25%",
     "uptimeMonth": "81.64%",
     "uptimeYear": "97.12%",
@@ -949,9 +949,9 @@
     "slug": "ubuntu-repos-backports",
     "status": "up",
     "uptime": "97.94%",
-    "uptimeDay": "78.04%",
-    "uptimeWeek": "46.98%",
-    "uptimeMonth": "87.24%",
+    "uptimeDay": "78.37%",
+    "uptimeWeek": "47.00%",
+    "uptimeMonth": "87.25%",
     "uptimeYear": "97.94%",
     "time": 875,
     "timeDay": 407,
@@ -969,7 +969,7 @@
       "2026-12-08": 1440,
       "2026-12-07": 1440,
       "2026-12-10": 349,
-      "2026-12-11": 73
+      "2026-12-11": 70
     }
   },
   {
