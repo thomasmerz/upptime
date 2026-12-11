@@ -1,7 +1,7 @@
 url: http://security.ubuntu.com/ubuntu
-status: down
+status: up
 code: 403
-responseTime: 404
-lastUpdated: 2026-12-10T10:57:05.071Z
+responseTime: 603
+lastUpdated: 2026-12-11T11:47:03.077Z
 startTime: 2026-05-26T15:32:53.775Z
 generator: Upptime <https://github.com/upptime/upptime>
