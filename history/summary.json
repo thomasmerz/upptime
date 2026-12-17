@@ -784,10 +784,10 @@
     "url": "https://events.karlsruhe-social.de/",
     "icon": "https://icons.duckduckgo.com/ip3/events.karlsruhe-social.de.ico",
     "slug": "events-karlsruhe-social",
-    "status": "up",
+    "status": "down",
     "uptime": "99.91%",
-    "uptimeDay": "100.00%",
-    "uptimeWeek": "100.00%",
+    "uptimeDay": "99.86%",
+    "uptimeWeek": "99.98%",
     "uptimeMonth": "99.93%",
     "uptimeYear": "99.91%",
     "time": 1013,
@@ -802,7 +802,8 @@
       "2026-06-11": 90,
       "2026-06-27": 30,
       "2026-11-20": 15,
-      "2026-11-27": 15
+      "2026-11-27": 15,
+      "2026-12-17": 2
     }
   },
   {
@@ -921,7 +922,7 @@
     "status": "up",
     "uptime": "97.20%",
     "uptimeDay": "100.00%",
-    "uptimeWeek": "81.64%",
+    "uptimeWeek": "84.63%",
     "uptimeMonth": "82.05%",
     "uptimeYear": "97.20%",
     "time": 1324,
@@ -953,12 +954,12 @@
     "status": "up",
     "uptime": "98.00%",
     "uptimeDay": "100.00%",
-    "uptimeWeek": "96.26%",
+    "uptimeWeek": "96.85%",
     "uptimeMonth": "87.65%",
     "uptimeYear": "98.00%",
     "time": 869,
     "timeDay": 315,
-    "timeWeek": 425,
+    "timeWeek": 420,
     "timeMonth": 975,
     "timeYear": 869,
     "dailyMinutesDown": {
