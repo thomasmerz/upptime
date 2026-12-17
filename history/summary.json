@@ -4,16 +4,16 @@
     "url": "$URL_NEXTCLOUD",
     "icon": "https://raw.githubusercontent.com/thomasmerz/upptime/master/assets/nextcloud_icon.png",
     "slug": "nextcloud",
-    "status": "degraded",
+    "status": "up",
     "uptime": "98.43%",
-    "uptimeDay": "83.96%",
-    "uptimeWeek": "97.71%",
+    "uptimeDay": "83.82%",
+    "uptimeWeek": "97.69%",
     "uptimeMonth": "99.47%",
     "uptimeYear": "93.83%",
-    "time": 1289,
-    "timeDay": 1979,
-    "timeWeek": 1734,
-    "timeMonth": 1439,
+    "time": 1284,
+    "timeDay": 1661,
+    "timeWeek": 1683,
+    "timeMonth": 1431,
     "timeYear": 1128,
     "dailyMinutesDown": {
       "2026-01-19": 15,
@@ -44,7 +44,7 @@
       "2026-04-09": 190,
       "2026-08-02": 158,
       "2026-10-21": 296,
-      "2026-12-17": 231
+      "2026-12-17": 233
     }
   },
   {
@@ -61,7 +61,7 @@
     "time": 124,
     "timeDay": 99,
     "timeWeek": 122,
-    "timeMonth": 128,
+    "timeMonth": 127,
     "timeYear": 125,
     "dailyMinutesDown": {
       "2026-03-11": 49
@@ -81,7 +81,7 @@
     "time": 872,
     "timeDay": 840,
     "timeWeek": 974,
-    "timeMonth": 1009,
+    "timeMonth": 1007,
     "timeYear": 909,
     "dailyMinutesDown": {
       "2026-03-02": 18
@@ -101,7 +101,7 @@
     "time": 1025,
     "timeDay": 865,
     "timeWeek": 1123,
-    "timeMonth": 1159,
+    "timeMonth": 1155,
     "timeYear": 1068,
     "dailyMinutesDown": {
       "2026-03-02": 18
@@ -121,7 +121,7 @@
     "time": 890,
     "timeDay": 808,
     "timeWeek": 979,
-    "timeMonth": 1020,
+    "timeMonth": 1017,
     "timeYear": 929,
     "dailyMinutesDown": {
       "2026-01-08": 15,
@@ -142,7 +142,7 @@
     "time": 1345,
     "timeDay": 1150,
     "timeWeek": 1585,
-    "timeMonth": 1414,
+    "timeMonth": 1410,
     "timeYear": 1366,
     "dailyMinutesDown": {
       "2026-01-23": 51,
@@ -167,7 +167,7 @@
     "time": 640,
     "timeDay": 560,
     "timeWeek": 623,
-    "timeMonth": 783,
+    "timeMonth": 785,
     "timeYear": 650,
     "dailyMinutesDown": {
       "2026-02-24": 242,
@@ -191,7 +191,7 @@
     "time": 638,
     "timeDay": 574,
     "timeWeek": 624,
-    "timeMonth": 648,
+    "timeMonth": 647,
     "timeYear": 644,
     "dailyMinutesDown": {
       "2026-02-23": 265,
@@ -258,7 +258,7 @@
     "time": 967,
     "timeDay": 857,
     "timeWeek": 835,
-    "timeMonth": 1040,
+    "timeMonth": 1048,
     "timeYear": 1003,
     "dailyMinutesDown": {
       "2026-01-23": 51,
@@ -283,7 +283,7 @@
     "time": 780,
     "timeDay": 619,
     "timeWeek": 786,
-    "timeMonth": 795,
+    "timeMonth": 794,
     "timeYear": 784,
     "dailyMinutesDown": {}
   },
@@ -301,7 +301,7 @@
     "time": 593,
     "timeDay": 465,
     "timeWeek": 596,
-    "timeMonth": 579,
+    "timeMonth": 578,
     "timeYear": 599,
     "dailyMinutesDown": {}
   },
@@ -319,7 +319,7 @@
     "time": 698,
     "timeDay": 506,
     "timeWeek": 651,
-    "timeMonth": 694,
+    "timeMonth": 692,
     "timeYear": 700,
     "dailyMinutesDown": {}
   },
@@ -337,7 +337,7 @@
     "time": 542,
     "timeDay": 427,
     "timeWeek": 520,
-    "timeMonth": 543,
+    "timeMonth": 542,
     "timeYear": 542,
     "dailyMinutesDown": {}
   },
@@ -877,19 +877,19 @@
     "url": "https://download.opensuse.org/distribution/leap/",
     "icon": "https://icons.duckduckgo.com/ip3/download.opensuse.org.ico",
     "slug": "open-suse-repos",
-    "status": "down",
+    "status": "up",
     "uptime": "99.99%",
-    "uptimeDay": "97.57%",
-    "uptimeWeek": "99.65%",
+    "uptimeDay": "97.51%",
+    "uptimeWeek": "99.64%",
     "uptimeMonth": "99.92%",
     "uptimeYear": "99.99%",
-    "time": 636,
-    "timeDay": 2172,
-    "timeWeek": 987,
-    "timeMonth": 657,
-    "timeYear": 636,
+    "time": 634,
+    "timeDay": 1712,
+    "timeWeek": 927,
+    "timeMonth": 647,
+    "timeYear": 634,
     "dailyMinutesDown": {
-      "2026-12-17": 35
+      "2026-12-17": 36
     }
   },
   {
@@ -921,7 +921,7 @@
     "status": "up",
     "uptime": "97.20%",
     "uptimeDay": "100.00%",
-    "uptimeWeek": "81.60%",
+    "uptimeWeek": "81.62%",
     "uptimeMonth": "82.05%",
     "uptimeYear": "97.20%",
     "time": 1324,
