@@ -1,7 +1,7 @@
 url: $URL_SYNCTHING_MERZ_NIMBUS_BI
-status: degraded
+status: up
 code: 200
-responseTime: 11497
-lastUpdated: 2026-12-24T23:52:03.769Z
+responseTime: 517
+lastUpdated: 2026-12-24T23:59:53.924Z
 startTime: 2021-02-16T22:44:53.000Z
 generator: Upptime <https://github.com/upptime/upptime>
