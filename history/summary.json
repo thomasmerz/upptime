@@ -4,16 +4,16 @@
     "url": "$URL_NEXTCLOUD",
     "icon": "https://raw.githubusercontent.com/thomasmerz/upptime/master/assets/nextcloud_icon.png",
     "slug": "nextcloud",
-    "status": "degraded",
+    "status": "up",
     "uptime": "98.43%",
-    "uptimeDay": "99.95%",
-    "uptimeWeek": "99.99%",
-    "uptimeMonth": "99.47%",
+    "uptimeDay": "99.33%",
+    "uptimeWeek": "99.90%",
+    "uptimeMonth": "99.45%",
     "uptimeYear": "93.83%",
-    "time": 1272,
-    "timeDay": 2198,
-    "timeWeek": 1715,
-    "timeMonth": 1575,
+    "time": 1266,
+    "timeDay": 1951,
+    "timeWeek": 1687,
+    "timeMonth": 1572,
     "timeYear": 1152,
     "dailyMinutesDown": {
       "2026-01-19": 15,
@@ -45,7 +45,7 @@
       "2026-08-02": 158,
       "2026-10-21": 296,
       "2026-12-17": 233,
-      "2026-12-28": 1
+      "2026-12-28": 10
     }
   },
   {
