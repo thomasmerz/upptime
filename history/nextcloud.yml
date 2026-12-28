@@ -1,7 +1,7 @@
 url: $URL_NEXTCLOUD
-status: up
+status: degraded
 code: 200
-responseTime: 1222
-lastUpdated: 2026-12-28T02:30:14.429Z
+responseTime: 3174
+lastUpdated: 2026-12-28T16:40:38.165Z
 startTime: 2021-02-16T22:44:44.000Z
 generator: Upptime <https://github.com/upptime/upptime>
