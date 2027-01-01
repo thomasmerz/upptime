@@ -880,20 +880,20 @@
     "url": "https://download.opensuse.org/distribution/leap/",
     "icon": "https://icons.duckduckgo.com/ip3/download.opensuse.org.ico",
     "slug": "open-suse-repos",
-    "status": "down",
-    "uptime": "99.99%",
-    "uptimeDay": "99.87%",
-    "uptimeWeek": "99.98%",
-    "uptimeMonth": "99.91%",
-    "uptimeYear": "99.99%",
-    "time": 860,
-    "timeDay": 26948,
-    "timeWeek": 7159,
-    "timeMonth": 2144,
-    "timeYear": 860,
+    "status": "up",
+    "uptime": "99.98%",
+    "uptimeDay": "97.35%",
+    "uptimeWeek": "99.62%",
+    "uptimeMonth": "99.83%",
+    "uptimeYear": "99.98%",
+    "time": 858,
+    "timeDay": 18072,
+    "timeWeek": 6399,
+    "timeMonth": 2095,
+    "timeYear": 858,
     "dailyMinutesDown": {
       "2026-12-17": 36,
-      "2027-01-01": 2
+      "2027-01-01": 38
     }
   },
   {
