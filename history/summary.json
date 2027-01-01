@@ -184,23 +184,23 @@
     "url": "$URL_SYNCTHING_HETZNER_CLOUDSERVER_FSN",
     "icon": "https://raw.githubusercontent.com/thomasmerz/upptime/master/assets/syncthing.net-img-favicons-favicon-32x32.png",
     "slug": "syncthing-fsn",
-    "status": "down",
+    "status": "up",
     "uptime": "99.84%",
-    "uptimeDay": "99.89%",
-    "uptimeWeek": "99.39%",
-    "uptimeMonth": "99.86%",
+    "uptimeDay": "99.33%",
+    "uptimeWeek": "99.31%",
+    "uptimeMonth": "99.84%",
     "uptimeYear": "99.93%",
     "time": 638,
-    "timeDay": 790,
-    "timeWeek": 712,
-    "timeMonth": 688,
-    "timeYear": 647,
+    "timeDay": 756,
+    "timeWeek": 713,
+    "timeMonth": 689,
+    "timeYear": 648,
     "dailyMinutesDown": {
       "2026-02-23": 265,
       "2026-03-11": 17,
       "2026-12-31": 11,
       "2026-12-30": 49,
-      "2027-01-01": 2
+      "2027-01-01": 10
     }
   },
   {
