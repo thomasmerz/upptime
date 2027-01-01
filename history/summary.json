@@ -859,20 +859,21 @@
     "url": "https://gitlab.com/explore",
     "icon": "https://raw.githubusercontent.com/thomasmerz/upptime/master/assets/144_Gitlab_logo_logos-512.png",
     "slug": "git-lab",
-    "status": "up",
+    "status": "down",
     "uptime": "99.99%",
-    "uptimeDay": "100.00%",
-    "uptimeWeek": "100.00%",
+    "uptimeDay": "99.88%",
+    "uptimeWeek": "99.98%",
     "uptimeMonth": "100.00%",
     "uptimeYear": "99.99%",
-    "time": 532,
-    "timeDay": 174,
-    "timeWeek": 183,
-    "timeMonth": 167,
-    "timeYear": 314,
+    "time": 531,
+    "timeDay": 120,
+    "timeWeek": 168,
+    "timeMonth": 165,
+    "timeYear": 313,
     "dailyMinutesDown": {
       "2026-03-04": 19,
-      "2026-03-06": 33
+      "2026-03-06": 33,
+      "2027-01-01": 2
     }
   },
   {
